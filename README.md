@@ -32,7 +32,7 @@ src/
 ### 1. Clone the repo
 
 ```
-git clone https://github.com/tu-usuario/tu-repo.git
+https://github.com/JuanJo92rs/Tic-Tac-Toe.git
 ```
 
 ### 2. Go to your project folder
